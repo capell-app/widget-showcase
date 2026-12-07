@@ -17,7 +17,8 @@ it('keeps composer and manifest members in exact parity', function (): void {
     $manifestMembers = widgetShowcaseStringList($manifest, 'dependencies.requires');
     sort($manifestMembers);
 
-    foreach ($manifestMembers as $member) {
+    // Core is a platform requirement of the bundle, not one of its widgets.
+    foreach (array_diff($manifestMembers, ['capell-app/core']) as $member) {
         $memberDirectory = dirname($root) . '/' . substr($member, strlen('capell-app/'));
         $memberManifest = capell_json_file_array($memberDirectory . '/capell.json');
         $assetDeclarations = array_values(array_filter(

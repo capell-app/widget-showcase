@@ -17,6 +17,7 @@
     "surfaces": [],
     "dependencies": {
         "requires": [
+            "capell-app/core",
             "capell-app/widget-audio-playlist",
             "capell-app/widget-before-after",
             "capell-app/widget-content-reveal",
@@ -39,6 +40,9 @@
         "frontend": []
     },
     "contributes": [],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": false,
         "settings": false,
