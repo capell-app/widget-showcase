@@ -9,7 +9,7 @@ For images there is a before and after slider, numbered points on a single pictu
 Every widget has its own settings and limits and needs Layout Builder, where editors add widgets to a page. Install the bundle from Capell's package manager and any of the ten not already installed is added. If one fails, the others added in that install are marked as not installed again. Editors find each one under its own name in the widget list.
 
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-showcase).
-- **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-showcase).
+- **Licence:** Published under MIT in `composer.json`.
 - **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.87`, `capell-app/widget-audio-playlist ^1.0`, `capell-app/widget-before-after ^1.0`, `capell-app/widget-content-reveal ^1.0`, `capell-app/widget-countdown ^1.0`, `capell-app/widget-data-chart ^1.0`, `capell-app/widget-hotspots ^1.0`, `capell-app/widget-live-poll ^1.0`, `capell-app/widget-location-map ^1.0`, `capell-app/widget-slideshow ^1.0`, `capell-app/widget-youtube ^1.0`.
 - **Install:** `composer require capell-app/widget-showcase:@beta`.
 
